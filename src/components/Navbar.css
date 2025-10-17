@@ -1,0 +1,19 @@
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 20px;
+  border-bottom: 1px solid rgba(0,0,0,0.1);
+  background: #ffffffcc;
+  backdrop-filter: blur(8px);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.nav a { color: inherit; }
+.nav__brand { font-weight: 700; }
+.nav__links { display: flex; gap: 14px; }
+.nav__auth { display: flex; gap: 12px; align-items: center; }
+.nav__user { font-size: 0.9rem; opacity: 0.8; }
+
+
