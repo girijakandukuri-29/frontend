@@ -1,4 +1,6 @@
-const API_BASE_URL = import.meta?.env?.VITE_API_BASE_URL || 'https://backend-9znf.onrender.com';
+//const API_BASE_URL = import.meta?.env?.VITE_API_BASE_URL || 'https://backend-9znf.onrender.com';
+const API_BASE_URL ='https://backend-9znf.onrender.com/api';
+
 
 function getAuthToken() {
   try {
